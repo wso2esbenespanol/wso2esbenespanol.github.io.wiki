@@ -1,0 +1,1 @@
+Para obtener información sobre como escribir post en el lenguaje "markdown" acceder al siguiente [link](http://joedicastro.com/pages/markdown.html).
